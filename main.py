@@ -9,8 +9,8 @@ or lettering anywhere; the gag is carried by pose and expression.
 The scene was picked from an 18-concept pool across five premise
 clusters (dog as ladder, dog holds the door, backwards lookout,
 sharing the loot, getaway cart); five finalists are committed as
-successive revisions, champion last. This revision: 3 of 5, counter
-picnic sharing the stolen cake, napkin tucked in.
+successive revisions, champion last. This revision: 4 of 5, getaway
+cart piled with snacks, raccoon steering with a pretzel.
 
 Pure standard-library vector-style drawing (own scanline rasterizer
 plus a hand-written PNG encoder via zlib/struct, so it runs in a
@@ -732,7 +732,7 @@ SCENES = {
     "ladder": scene_ladder,
 }
 
-SCENE = "picnic"
+SCENE = "cart"
 
 
 def main() -> None:
